@@ -201,17 +201,17 @@
     ],
     "cities": [
       "Athens",
+      "Brussels",
+      "Rome",
       "Bucharest",
       "Milan",
-      "Warsaw",
-      "Brussels",
-      "Rome"
+      "Warsaw"
     ],
     "countries": [
       "PL",
-      "IT",
       "GR",
       "BE",
+      "IT",
       "RO"
     ],
     "thumbnail": [

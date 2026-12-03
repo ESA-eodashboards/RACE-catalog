@@ -221,45 +221,45 @@
       "commerce"
     ],
     "satellite": [
-      "Sentinel-1",
-      "ICEYE SAR"
+      "ICEYE SAR",
+      "Sentinel-1"
     ],
     "sensor": [
       "C-SAR"
     ],
     "cities": [
-      "Russelsheim",
-      "Neckarsulm",
-      "Ghent",
-      "Dingolfing",
-      "Sindelfingen",
-      "Craiova",
-      "Wolfsburg",
-      "Kvasiny",
       "Saarlouis",
-      "Mioveni",
-      "Nosovice",
-      "Zwickau",
-      "Cassino",
-      "Emden",
-      "Bremen",
       "Ingolstadt",
-      "Eisenach",
-      "Koln",
       "Swindon",
       "Regensburg",
+      "Eisenach",
+      "Sindelfingen",
+      "Neckarsulm",
+      "Mioveni",
+      "Russelsheim",
+      "Wolfsburg",
       "Leipzig",
+      "Barcelona",
+      "Koln",
+      "Nosovice",
+      "Kvasiny",
       "Martorell",
-      "Barcelona"
+      "Bremen",
+      "Cassino",
+      "Dingolfing",
+      "Craiova",
+      "Zwickau",
+      "Emden",
+      "Ghent"
     ],
     "countries": [
       "CZ",
-      "ES",
-      "IT",
       "BE",
-      "RO",
+      "ES",
+      "DE",
+      "IT",
       "GB",
-      "DE"
+      "RO"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E8_industrial_inventory/E8_industrial_inventory_photo.jpg"

@@ -240,24 +240,24 @@
       "C-SAR"
     ],
     "countries": [
+      "RU",
+      "PL",
+      "GR",
+      "BE",
+      "LV",
+      "ES",
       "EE",
       "LT",
-      "PL",
-      "IE",
-      "ES",
-      "IT",
-      "RU",
-      "NO",
-      "FR",
-      "BE",
-      "GR",
-      "PT",
-      "LV",
       "TR",
-      "RO",
-      "NL",
+      "IE",
+      "NO",
       "DE",
-      "DK"
+      "FR",
+      "NL",
+      "PT",
+      "IT",
+      "DK",
+      "RO"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E1b_vessel_density_timeseries/E1b_vessel_density_timeseries_photo.jpg"

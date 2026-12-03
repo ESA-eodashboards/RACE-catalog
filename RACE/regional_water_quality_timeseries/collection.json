@@ -207,10 +207,10 @@
       "N3"
     ],
     "themes": [
-      "climate",
+      "health",
       "sport",
-      "water",
-      "health"
+      "climate",
+      "water"
     ],
     "satellite": [
       "Sentinel-3"
@@ -220,18 +220,18 @@
     ],
     "cities": [
       "Constanta",
+      "Marseilles",
+      "Barcelona",
       "Lisbon",
       "Hamburg",
-      "Venice Lagoon",
-      "Marseilles",
-      "Barcelona"
+      "Venice Lagoon"
     ],
     "countries": [
-      "GE",
       "ES",
-      "IT",
-      "FR",
+      "GE",
       "PT",
+      "FR",
+      "IT",
       "RO"
     ],
     "thumbnail": [

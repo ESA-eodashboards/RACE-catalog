@@ -216,9 +216,9 @@
       "N1_CH4"
     ],
     "themes": [
-      "climate",
       "health",
-      "air"
+      "air",
+      "climate"
     ],
     "satellite": [
       "GOSAT",

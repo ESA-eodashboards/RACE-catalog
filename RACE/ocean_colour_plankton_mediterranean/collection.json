@@ -156,8 +156,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-10-28T00:00:00Z",
-          "2026-11-10T00:00:00Z"
+          "2026-11-15T00:00:00Z",
+          "2026-12-02T00:00:00Z"
         ]
       ]
     }
@@ -178,15 +178,15 @@
       "water"
     ],
     "satellite": [
-      "Sentinel-3",
       "Suomi NPP",
+      "Sentinel-3",
       "Aqua",
       "JPSS-1"
     ],
     "sensor": [
-      "VIIRS",
+      "MODIS",
       "OLCI",
-      "MODIS"
+      "VIIRS"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3c_ocean_colour_plankton_mediterranean/N3c_ocean_colour_plankton_mediterranean.png"

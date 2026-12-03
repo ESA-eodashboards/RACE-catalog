@@ -169,12 +169,12 @@
     ],
     "themes": [
       "industry",
-      "energy",
-      "commerce"
+      "commerce",
+      "energy"
     ],
     "cities": [
-      "Gioia Tauro",
-      "Genoa"
+      "Genoa",
+      "Gioia Tauro"
     ],
     "countries": [
       "IT"

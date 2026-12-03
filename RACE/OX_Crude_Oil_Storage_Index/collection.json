@@ -233,55 +233,55 @@
     ],
     "themes": [
       "industry",
-      "energy",
-      "commerce"
+      "commerce",
+      "energy"
     ],
     "satellite": [
-      "Sentinel-1",
-      "Sentinel-2"
+      "Sentinel-2",
+      "Sentinel-1"
     ],
     "sensor": [
-      "C-SAR",
-      "MSI"
+      "MSI",
+      "C-SAR"
     ],
     "cities": [
-      "Cork",
-      "Finnart",
-      "Teesport",
+      "Le Havre",
       "Rotterdam",
+      "Grangemouth",
       "Fos-Lavera",
-      "Antwerp",
-      "Wilhelmshaven",
-      "Corinth",
       "Thessaloniki",
-      "Elefsina",
-      "Godorf Wesseling",
+      "Dalmeny",
+      "Antwerp",
+      "Tarragona",
+      "Schwechat",
       "Pachi",
+      "Godorf Wesseling",
+      "Sullom Voe",
+      "Teesport",
+      "Elefsina",
       "Cartagena",
       "Aspropyrgos",
-      "Sullom Voe",
-      "Grangemouth",
-      "Dalmeny",
+      "Corinth",
       "Sarroch",
-      "Tarragona",
-      "Trieste",
-      "Algeciras",
+      "Finnart",
       "Omisalj",
-      "Le Havre",
-      "Schwechat"
+      "Trieste",
+      "Wilhelmshaven",
+      "Algeciras",
+      "Cork"
     ],
     "countries": [
-      "HR",
-      "AT",
-      "DE",
-      "IE",
-      "ES",
-      "IT",
-      "FR",
       "GR",
-      "GB",
+      "BE",
+      "ES",
+      "AT",
+      "IE",
+      "HR",
       "NL",
-      "BE"
+      "DE",
+      "FR",
+      "IT",
+      "GB"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/OX_Crude_Oil_Storage_Index/OX_Crude_Oil_Storage_Index_photo.jpg"

@@ -211,31 +211,31 @@
       "water"
     ],
     "satellite": [
-      "Metop-B",
-      "Sentinel-3",
-      "Other",
       "Suomi NPP",
-      "JPSS-1"
+      "Sentinel-3",
+      "JPSS-1",
+      "Other",
+      "Metop-B"
     ],
     "sensor": [
-      "VIIRS",
+      "SLSTR",
       "AVHRR",
-      "SLSTR"
+      "VIIRS"
     ],
     "cities": [
       "Constanta",
+      "Marseilles",
+      "Barcelona",
       "Lisbon",
       "Hamburg",
-      "Venice Lagoon",
-      "Marseilles",
-      "Barcelona"
+      "Venice Lagoon"
     ],
     "countries": [
-      "GE",
       "ES",
-      "IT",
-      "FR",
+      "GE",
       "PT",
+      "FR",
+      "IT",
       "RO"
     ],
     "thumbnail": [

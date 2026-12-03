@@ -68,23 +68,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.06,
               "format": "range",
-              "minimum": 0.06,
-              "step": 1
+              "minimum": 0.03,
+              "default": 0.06,
+              "step": 0.5
             },
             "vmax": {
               "type": "number",
-              "default": 50.0,
               "format": "range",
-              "maximum": 75.0,
-              "step": 1
+              "maximum": 62.5,
+              "default": 50.0,
+              "step": 0.5
             }
-          },
-          "format": "minmax"
+          }
         },
         "noClamp": {
           "type": "string",
@@ -129,8 +129,8 @@
         }
       },
       "required": [
-        "vminmax",
         "cmap",
+        "vminmax",
         "noClamp",
         "logScale"
       ]
@@ -138,12 +138,11 @@
     "legend": {
       "title": "milligram m^-3",
       "scaleType": "log10",
-      "tickFormat": ".0f",
-      "rangeProperty": "cmap",
       "domainProperties": [
         "vmin",
         "vmax"
-      ]
+      ],
+      "rangeProperty": "cmap"
     }
   },
   "subtitle": "Ocean colour plankton description",
@@ -193,8 +192,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-10-28T00:00:00Z",
-          "2026-11-10T00:00:00Z"
+          "2026-11-15T00:00:00Z",
+          "2026-12-02T00:00:00Z"
         ]
       ]
     }
@@ -211,7 +210,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 15660,
+      "file:size": 15751,
       "roles": [
         "collection-mirror"
       ]
